@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312" role="img" aria-label="NOLAK — Bộ tiện ích văn phòng chạy cục bộ">
+  <!-- Background Navy 900 (#172554) -->
+  <rect x="0" y="0" width="820" height="312" fill="#172554"/>
+
+  <!-- Subtle architectural grid (leaving bottom-left avatar zone 0..190 uncluttered) -->
+  <g stroke="#1E3A8A" stroke-width="1" opacity="0.65">
+    <line x1="210" y1="0" x2="210" y2="312"/>
+    <line x1="784" y1="0" x2="784" y2="312"/>
+    <line x1="0" y1="36" x2="820" y2="36"/>
+    <line x1="0" y1="276" x2="820" y2="276"/>
+  </g>
+
+  <!-- Minimal decorative accent block far in top-left (above FB avatar crop area) -->
+  <g transform="translate(36, 44)" opacity="0.32">
+    <rect x="0" y="0" width="128" height="10" rx="5" fill="#1E3A8A"/>
+    <rect x="0" y="20" width="90" height="10" rx="5" fill="#1E3A8A"/>
+    <rect x="0" y="40" width="54" height="10" rx="5" fill="#34D399"/>
+  </g>
+
+  <!-- Subtle corner ticks on right safe content area (x=210..784) -->
+  <g stroke="#34D399" stroke-width="1.5" opacity="0.45" fill="none">
+    <path d="M210 52 V36 H226"/>
+    <path d="M768 36 H784 V52"/>
+    <path d="M210 260 V276 H226"/>
+    <path d="M768 276 H784 V260"/>
+  </g>
+
+  <!-- Brand Row (Safe from bottom-left Facebook profile avatar) -->
+  <g transform="translate(234, 54) scale(1.375)">
+    <path d="M4 4 H10 V17 L18 4 H24 V28 H18 V15 L10 28 H4 Z" fill="#FFFFFF"/>
+    <path d="M21 16 L28 6 H22.5 L17.5 13.5 Z" fill="#34D399"/>
+    <path d="M21 16 L28 26 H22.5 L17.5 18.5 Z" fill="#34D399"/>
+  </g>
+  <text x="288" y="88" font-family="'Plus Jakarta Sans', 'Inter', 'Liberation Sans', sans-serif" font-size="32" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">NOLAK</text>
+
+  <!-- Domain Pill -->
+  <rect x="652" y="60" width="110" height="32" rx="16" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <circle cx="672" cy="76" r="4" fill="#34D399"/>
+  <text x="716" y="81" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="14" font-weight="700" fill="#DBEAFE">nolak.vn</text>
+
+  <!-- Headline -->
+  <text x="234" y="148" font-family="'Plus Jakarta Sans', 'Inter', 'Liberation Sans', sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">Xử lý Excel &amp; hóa đơn trên máy bạn</text>
+
+  <!-- Subtitle -->
+  <text x="234" y="182" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="15.5" font-weight="500" fill="#DBEAFE">Khớp bảng lệch dấu · Gom hóa đơn A4 trình ký · 0 gửi file lên mạng</text>
+
+  <!-- Product Chips -->
+  <!-- NOLAK Sheet (#10B981 bg, STRICTLY #0F172A text) -->
+  <rect x="234" y="210" width="150" height="40" rx="10" fill="#10B981"/>
+  <text x="309" y="235.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', 'Liberation Sans', sans-serif" font-size="16" font-weight="800" fill="#0F172A">NOLAK Sheet</text>
+
+  <!-- NOLAK Bill (#2563EB bg, #FFFFFF text) -->
+  <rect x="398" y="210" width="136" height="40" rx="10" fill="#2563EB"/>
+  <text x="466" y="235.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', 'Liberation Sans', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">NOLAK Bill</text>
+
+  <!-- Trust Chip -->
+  <rect x="548" y="210" width="214" height="40" rx="10" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+  <text x="655" y="235.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="14" font-weight="600" fill="#DBEAFE">Đóng tab sạch dữ liệu</text>
+</svg>

@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="bill-guide-title bill-guide-desc">
+  <title id="bill-guide-title">Hướng dẫn gom hóa đơn A4 3 bước với NOLAK Bill</title>
+  <desc id="bill-guide-desc">Bước 1: Thả ảnh hóa đơn JPG hoặc PNG. Bước 2: Tự xếp lưới khổ A4 chừa lề trái đóng gáy 20mm và chân trang 10mm, giữ sạch không đóng dấu chéo. Bước 3: Xuất PDF trình ký và cộng tổng tiền VNĐ.</desc>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="320" rx="16" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="958.5" height="318.5" rx="15.25" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(24, 17) scale(0.75)">
+    <path d="M4 4 H10 V17 L18 4 H24 V28 H18 V15 L10 28 H4 Z" fill="#1E3A8A"/>
+    <path d="M21 16 L28 6 H22.5 L17.5 13.5 Z" fill="#10B981"/>
+    <path d="M21 16 L28 26 H22.5 L17.5 18.5 Z" fill="#10B981"/>
+  </g>
+  <text x="56" y="34" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#0F172A">NOLAK Bill</text>
+  <text x="148" y="34" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="13" font-weight="400" fill="#475569">· Gom ảnh hóa đơn lên A4 trình ký trong 3 bước</text>
+
+  <!-- Spec Badge -->
+  <rect x="720" y="16" width="216" height="26" rx="13" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <circle cx="736" cy="29" r="4" fill="#1E3A8A"/>
+  <text x="747" y="33.5" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="11.5" font-weight="600" fill="#1E3A8A">Chuẩn A4 · Lề đóng gáy 20mm</text>
+
+  <!-- ==================== STEP 01 ==================== -->
+  <g transform="translate(24, 58)">
+    <rect x="0" y="0" width="284" height="238" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Badge 01 (Bill Blue #2563EB, white text) -->
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#2563EB"/>
+    <text x="32" y="32.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">01</text>
+    <text x="58" y="33" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Thả ảnh hóa đơn JPG/PNG</text>
+
+    <!-- Dropzone with 3 receipt photo cards -->
+    <rect x="16" y="54" width="252" height="126" rx="10" fill="#F8FAFC" stroke="#93C5FD" stroke-width="1.25" stroke-dasharray="5 4"/>
+
+    <!-- Receipt 1 -->
+    <rect x="30" y="68" width="66" height="84" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="36" y="74" width="54" height="8" rx="2" fill="#EFF6FF"/>
+    <line x1="36" y1="90" x2="80" y2="90" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <line x1="36" y1="100" x2="72" y2="100" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="36" y1="110" x2="84" y2="110" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="36" y1="124" x2="90" y2="124" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="86" y="140" text-anchor="end" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="8.5" font-weight="700" fill="#1E3A8A">450.000&#160;₫</text>
+
+    <!-- Receipt 2 -->
+    <rect x="109" y="64" width="66" height="88" rx="5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.25"/>
+    <rect x="115" y="70" width="54" height="8" rx="2" fill="#DBEAFE"/>
+    <line x1="115" y1="86" x2="158" y2="86" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <line x1="115" y1="96" x2="152" y2="96" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="115" y1="106" x2="164" y2="106" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="115" y1="120" x2="169" y2="120" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="165" y="140" text-anchor="end" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="8.5" font-weight="700" fill="#1E3A8A">1.250.000&#160;₫</text>
+
+    <!-- Receipt 3 -->
+    <rect x="188" y="68" width="66" height="84" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="194" y="74" width="54" height="8" rx="2" fill="#EFF6FF"/>
+    <line x1="194" y1="90" x2="236" y2="90" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <line x1="194" y1="100" x2="242" y2="100" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="194" y1="110" x2="228" y2="110" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="194" y1="124" x2="248" y2="124" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="244" y="140" text-anchor="end" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="8.5" font-weight="700" fill="#1E3A8A">320.000&#160;₫</text>
+
+    <text x="142" y="170" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="10.5" font-weight="600" fill="#334155">Ảnh lưu cục bộ · Không đóng dấu đè</text>
+
+    <!-- Bottom description -->
+    <text x="16" y="203" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">Kéo thả ảnh biên lai, phiếu thu rồi</text>
+    <text x="16" y="221" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">nhập nhanh số tiền từng chứng từ.</text>
+  </g>
+
+  <!-- Connector Arrow 1 -> 2 -->
+  <path d="M314 177 H331 M325 171 L331 177 L325 183" fill="none" stroke="#1E3A8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ==================== STEP 02 ==================== -->
+  <g transform="translate(338, 58)">
+    <rect x="0" y="0" width="284" height="238" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Badge 02 (Navy #1E3A8A, white text - AAA) -->
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#1E3A8A"/>
+    <text x="32" y="32.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">02</text>
+    <text x="58" y="33" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Tự xếp lưới A4 (lề 20mm)</text>
+
+    <!-- A4 Proportion Sheet (92 x 130 ~ 210:297) -->
+    <rect x="22" y="52" width="92" height="130" rx="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2"/>
+
+    <!-- Left 20mm binding margin (20/210 * 92 = 8.76px -> 10px visually crisp) -->
+    <rect x="23" y="53" width="10" height="128" fill="#DBEAFE"/>
+    <line x1="33" y1="53" x2="33" y2="181" stroke="#2563EB" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <!-- Punch holes -->
+    <circle cx="28" cy="94" r="2.1" fill="#FFFFFF" stroke="#2563EB" stroke-width="0.9"/>
+    <circle cx="28" cy="136" r="2.1" fill="#FFFFFF" stroke="#2563EB" stroke-width="0.9"/>
+
+    <!-- Footer 10mm strip -->
+    <rect x="23" y="172" width="90" height="9" fill="#F1F5F9"/>
+    <line x1="23" y1="172" x2="113" y2="172" stroke="#CBD5E1" stroke-width="0.75"/>
+    <line x1="39" y1="176.5" x2="100" y2="176.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Top/right clean margin inner area: 4 clean receipt frames (2x2), NO diagonal watermark -->
+    <rect x="38" y="60" width="33" height="41" rx="2" fill="#EFF6FF" stroke="#60A5FA" stroke-width="0.9"/>
+    <line x1="42" y1="68" x2="65" y2="68" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="75" x2="60" y2="75" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="93" x2="66" y2="93" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+
+    <rect x="76" y="60" width="33" height="41" rx="2" fill="#EFF6FF" stroke="#60A5FA" stroke-width="0.9"/>
+    <line x1="80" y1="68" x2="103" y2="68" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+    <line x1="80" y1="75" x2="98" y2="75" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="80" y1="93" x2="104" y2="93" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+
+    <rect x="38" y="106" width="33" height="41" rx="2" fill="#EFF6FF" stroke="#60A5FA" stroke-width="0.9"/>
+    <line x1="42" y1="114" x2="63" y2="114" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="121" x2="62" y2="121" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="139" x2="66" y2="139" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+
+    <rect x="76" y="106" width="33" height="41" rx="2" fill="#EFF6FF" stroke="#60A5FA" stroke-width="0.9"/>
+    <line x1="80" y1="114" x2="104" y2="114" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+    <line x1="80" y1="121" x2="96" y2="121" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="80" y1="139" x2="104" y2="139" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Signature reserve zone above footer -->
+    <rect x="38" y="153" width="71" height="14" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2 2"/>
+    <text x="73.5" y="162.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="6.8" font-weight="600" fill="#475569">Ký duyệt</text>
+
+    <!-- Callout Annotations (Right side of mini A4, generous padding) -->
+    <rect x="128" y="55" width="142" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="137" y="73" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">Lề đóng gáy 20mm</text>
+
+    <rect x="128" y="90" width="142" height="28" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <text x="137" y="108" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="10.5" font-weight="700" fill="#065F46">4 ảnh sạch · 0 dấu đè</text>
+
+    <rect x="128" y="125" width="150" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="135" y="143" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="9.5" font-weight="600" fill="#334155">Chữ ký cách chân trang 20mm</text>
+
+    <text x="128" y="172" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="10.5" font-weight="600" fill="#475569">Dải chân trang: 10mm</text>
+
+    <!-- Bottom description -->
+    <text x="16" y="203" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">Bấm ghim, kẹp còng không cắt chữ;</text>
+    <text x="16" y="221" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">chừa sẵn khoảng ký duyệt rõ ràng.</text>
+  </g>
+
+  <!-- Connector Arrow 2 -> 3 -->
+  <path d="M628 177 H645 M639 171 L645 177 L639 183" fill="none" stroke="#1E3A8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ==================== STEP 03 ==================== -->
+  <g transform="translate(652, 58)">
+    <rect x="0" y="0" width="284" height="238" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Badge 03 (Bill Blue #2563EB, white text) -->
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#2563EB"/>
+    <text x="32" y="32.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">03</text>
+    <text x="58" y="33" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Xuất PDF trình ký &amp; cộng VNĐ</text>
+
+    <!-- Summary PDF card -->
+    <rect x="16" y="56" width="252" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Total row -->
+    <rect x="26" y="66" width="232" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="36" y="87" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="11" font-weight="600" fill="#334155">Tổng cộng (4 tờ)</text>
+    <text x="248" y="87" text-anchor="end" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">14.250.000&#160;₫</text>
+
+    <!-- Signature mini preview -->
+    <rect x="26" y="106" width="111" height="28" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="81.5" y="118" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="9" font-weight="600" fill="#475569">Người lập biểu</text>
+    <line x1="48" y1="128" x2="115" y2="128" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <rect x="147" y="106" width="111" height="28" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="202.5" y="118" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="9" font-weight="600" fill="#475569">Kế toán / Duyệt</text>
+    <line x1="169" y1="128" x2="236" y2="128" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <!-- Export PDF Button (Navy #1E3A8A, white text - AAA) -->
+    <rect x="26" y="142" width="232" height="32" rx="7" fill="#1E3A8A"/>
+    <path d="M84 152 V160 M80.5 156.5 L84 160 L87.5 156.5 M79 163 H89" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="162.5" text-anchor="middle" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Tải PDF trình ký</text>
+
+    <!-- Bottom description -->
+    <text x="16" y="203" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">Font tiếng Việt nhúng sẵn, hiển thị</text>
+    <text x="16" y="221" font-family="'Inter', 'Liberation Sans', sans-serif" font-size="12" fill="#334155">chuẩn dấu và ký hiệu ₫ khi in.</text>
+  </g>
+</svg>
