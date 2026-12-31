@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="NOLAK">
+  <rect x="0" y="0" width="32" height="32" rx="7" fill="#1E3A8A"/>
+  <g transform="translate(3.2, 3.2) scale(0.8)">
+    <path d="M4 4 H10 V17 L18 4 H24 V28 H18 V15 L10 28 H4 Z" fill="#FFFFFF"/>
+    <path d="M21 16 L28 6 H22.5 L17.5 13.5 Z" fill="#34D399"/>
+    <path d="M21 16 L28 26 H22.5 L17.5 18.5 Z" fill="#34D399"/>
+  </g>
+</svg>
