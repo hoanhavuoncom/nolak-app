@@ -1,0 +1,79 @@
+:root {
+  /* Nolak Navy (Primary) */
+  --nolak-navy-50: #eff6ff;
+  --nolak-navy-100: #dbeafe;
+  --nolak-navy-200: #bfdbfe;
+  --nolak-navy-300: #93c5fd;
+  --nolak-navy-400: #60a5fa;
+  --nolak-navy-500: #3b82f6;
+  --nolak-navy-600: #2563eb;
+  --nolak-navy-700: #1d4ed8;
+  --nolak-navy-800: #1e3a8a;
+  --nolak-navy-900: #172554;
+
+  /* Nolak Emerald (Action / Match) */
+  --nolak-emerald-50: #ecfdf5;
+  --nolak-emerald-100: #d1fae5;
+  --nolak-emerald-200: #a7f3d0;
+  --nolak-emerald-300: #6ee7b7;
+  --nolak-emerald-400: #34d399;
+  --nolak-emerald-500: #10b981;
+  --nolak-emerald-600: #059669;
+  --nolak-emerald-700: #047857;
+  --nolak-emerald-800: #065f46;
+  --nolak-emerald-900: #064e3b;
+
+  /* Slate Surface */
+  --nolak-canvas: #f8fafc;
+  --nolak-surface: #ffffff;
+  --nolak-subtle: #f1f5f9;
+  --nolak-border: #e2e8f0;
+  --nolak-border-strong: #cbd5e1;
+  --nolak-text-primary: #0f172a;
+  --nolak-text-secondary: #334155;
+  --nolak-text-muted: #475569;
+
+  /* Product Accents */
+  --nolak-sheet-accent: #10b981;
+  --nolak-sheet-text: #065f46;
+  --nolak-sheet-bg: #ecfdf5;
+
+  --nolak-bill-accent: #2563eb;
+  --nolak-bill-text: #1e3a8a;
+  --nolak-bill-bg: #eff6ff;
+
+  --nolak-text-accent: #7c3aed;
+  --nolak-text-text: #4c1d95;
+  --nolak-text-bg: #f5f3ff;
+
+  --nolak-tax-accent: #d97706;
+  --nolak-tax-text: #78350f;
+  --nolak-tax-bg: #fffbeb;
+
+  /* Semantic Reconciliation States */
+  --nolak-exact-bg: #ecfdf5;
+  --nolak-exact-border: #10b981;
+  --nolak-exact-text: #065f46;
+
+  --nolak-fuzzy-bg: #fffbeb;
+  --nolak-fuzzy-border: #f59e0b;
+  --nolak-fuzzy-text: #92400e;
+
+  --nolak-mismatch-bg: #fff1f2;
+  --nolak-mismatch-border: #e11d48;
+  --nolak-mismatch-text: #9f1239;
+
+  /* Focus Ring */
+  --nolak-focus-ring: 0 0 0 3px rgba(16, 185, 129, 0.35);
+
+  /* Typography */
+  --nolak-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --nolak-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --nolak-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --nolak-radius-sm: 6px;
+  --nolak-radius-md: 10px;
+  --nolak-radius-lg: 14px;
+  --nolak-radius-xl: 18px;
+}
